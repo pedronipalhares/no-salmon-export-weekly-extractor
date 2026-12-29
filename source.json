@@ -1,0 +1,26 @@
+{
+  "name": "Norway · Salmon export weekly",
+  "hosts": [
+    "data.ssb.no"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "no_salmon_export_weekly",
+      "args": [
+        "--csv-only"
+      ],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "NO_SALMON_EXPORT_WEEKLY.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "NO_SALMON_EXPORT_WEEKLY.csv"
+      ]
+    }
+  ]
+}
