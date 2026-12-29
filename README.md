@@ -2,7 +2,7 @@
 
 Compare Norwegian salmon shipment volume with export prices by week. Review holiday effects before interpreting a short-term volume decline.
 
-**Seafood** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Seafood** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 1 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
